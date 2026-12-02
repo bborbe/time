@@ -4,10 +4,10 @@ github.com/bborbe/collection v1.21.9 h1:OjPoCj+s+6/ZOcrB0PQU0M9p0OaWVdgWyl5+DhIb
 github.com/bborbe/collection v1.21.9/go.mod h1:nMOfUE29djizqSTytT+OGvl41NvFfU1HpIjRnpl8Zco=
 github.com/bborbe/errors v1.7.1 h1:/noxWpxSsRwPx3W6bkAHArPZIoIas7Vm4uwZgP8vyyo=
 github.com/bborbe/errors v1.7.1/go.mod h1:+E6qAPGkKK+ZOTRh7+a8OFDtqvFiQwg0BUmXZvTdKag=
-github.com/bborbe/math v1.4.21 h1:95Qo/m3VCY0Nt6v6lWFyzIAj1eG4PE381HsYVg2Wa5s=
-github.com/bborbe/math v1.4.21/go.mod h1:qqGGnxR5mA/IT5vMbXtzvQbZQeFyl1YZx74AfWPTzYw=
-github.com/bborbe/parse v1.12.8 h1:B1MN1u3UzPQpnN645+TSy6zHncA/MJh5FEPy4reBlC8=
-github.com/bborbe/parse v1.12.8/go.mod h1:GGz16cnjkbpBJLkpDZ8rAtgK7HtAkaCphshMtuQZ+7k=
+github.com/bborbe/math v1.4.22 h1:lt6q/njqqbCb9a+hhnjHxtTHAJ49mkJfwBiSDqI6PMM=
+github.com/bborbe/math v1.4.22/go.mod h1:E7++5GWSJ2Tcatsh9cRmNNw+AkkuLkcpSbJd7CYXId0=
+github.com/bborbe/parse v1.12.9 h1:rkqFfzcdE0e3qc9Ow65V6bwSNjhFYt8eWRZ/lnwXJs4=
+github.com/bborbe/parse v1.12.9/go.mod h1:I/wRZzlxNOlPM2iKwFsMinTiWt3r15LEVQj+NYeYs+4=
 github.com/bborbe/run v1.13.0 h1:fW2BgR/onojM+R9etM2unlfK/0Q+NOm3Q1d85VT90Yo=
 github.com/bborbe/run v1.13.0/go.mod h1:lzgH7sp97z5UgXye1PuPtzEHQfipt4+xJcM6wd4gK3s=
 github.com/bborbe/validation v1.5.12 h1:bzvI6iiyVihrZrb9LlBCNVsgMUvIFIi3lPMQM8zY6B4=
