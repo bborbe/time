@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/bborbe/collection v1.21.9
 	github.com/bborbe/errors v1.7.1
-	github.com/bborbe/parse v1.12.8
+	github.com/bborbe/parse v1.12.9
 	github.com/bborbe/validation v1.5.12
 	github.com/golang/glog v1.2.5
 	github.com/onsi/ginkgo/v2 v2.34.0
@@ -15,7 +15,7 @@ require (
 
 require (
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
-	github.com/bborbe/math v1.4.21 // indirect
+	github.com/bborbe/math v1.4.22 // indirect
 	github.com/bborbe/run v1.13.0 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
