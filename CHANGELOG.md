@@ -8,7 +8,7 @@ Please choose versions by [Semantic Versioning](http://semver.org/).
 * MINOR version when you add functionality in a backwards-compatible manner, and
 * PATCH version when you make backwards-compatible bug fixes.
 
-## Unreleased
+## v1.27.32
 
 - chore: update Go to 1.27.5 and github.com/bborbe/collection to v1.21.10, github.com/bborbe/errors to v1.7.2, github.com/bborbe/parse to v1.12.10, github.com/bborbe/validation to v1.5.13, github.com/onsi/ginkgo/v2 to v2.35.0, github.com/onsi/gomega to v1.45.0
 
